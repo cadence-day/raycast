@@ -1,0 +1,23 @@
+# dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+raycast-env.d.ts
+
+# secrets and local config: never commit
+.env
+.env.*
+*.pem
+*.key
+
+# audio and models stay on the machine, never in the repo
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.bin
+*.gguf
+*.ggml
+models/
+
+.DS_Store
