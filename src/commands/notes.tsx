@@ -1,5 +1,5 @@
-import { NotPaired } from "../components/NotPaired";
+import { ComingNext } from "../components/ComingNext";
 
 export default function Notes() {
-  return <NotPaired command="notes" />;
+  return <ComingNext what="Reading your notes" />;
 }
