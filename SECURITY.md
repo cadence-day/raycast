@@ -4,7 +4,7 @@ This repo is public and the extension handles end-to-end encrypted data.
 
 ## Rules
 
-- cdv2 key material and the Clerk refresh token live only in the macOS
+- cdv2 key material and the Clerk client token live only in the macOS
   Keychain (the `security` CLI). Never in env files, extension preferences,
   `LocalStorage`, fixtures or snapshots.
 - Never log or print decrypted names or notes, keys, tokens or envelopes.

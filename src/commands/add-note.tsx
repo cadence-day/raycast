@@ -1,5 +1,5 @@
-import { NotPaired } from "../components/NotPaired";
+import { ComingNext } from "../components/ComingNext";
 
 export default function AddNote() {
-  return <NotPaired command="add-note" />;
+  return <ComingNext what="Adding a note" />;
 }
