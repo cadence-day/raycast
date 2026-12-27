@@ -1,5 +1,5 @@
-import { NotPaired } from "../components/NotPaired";
+import { ComingNext } from "../components/ComingNext";
 
 export default function Stats() {
-  return <NotPaired command="stats" />;
+  return <ComingNext what="Stats" />;
 }

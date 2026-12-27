@@ -1,5 +1,5 @@
-import { NotPaired } from "../components/NotPaired";
+import { ComingNext } from "../components/ComingNext";
 
 export default function RecordHour() {
-  return <NotPaired command="record-hour" />;
+  return <ComingNext what="Recording the hour" />;
 }

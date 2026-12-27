@@ -21,3 +21,6 @@ raycast-env.d.ts
 models/
 
 .DS_Store
+
+# agent worktrees
+.claude/
